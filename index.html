@@ -1,266 +1,687 @@
 <!DOCTYPE html>
-<html lang="en">
+<html lang="hi">
 <head>
-  <meta charset="UTF-8" />
-  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-  <title>Ishani Roy | Official VIP Channel</title>
-  <link rel="preconnect" href="https://fonts.googleapis.com">
-  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Plus+Jakarta+Sans:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=1.0, user-scalable=no">
+    <title>SHIVAM SINGHANIA | Official Telegram Channel</title>
+    <!-- Fonts -->
+    <link rel="preconnect" href="https://fonts.googleapis.com">
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+    <link href="https://fonts.googleapis.com/css2?family=Cinzel:wght@700;900&family=Montserrat:wght@400;600;700;800;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome for Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
 
-  <style>
-    :root {
-      --bg-dark: #0a0a0f;
-      --card-bg: rgba(22, 22, 34, 0.78);
-      --accent: #d4af37;
-      --accent-glow: rgba(212, 175, 55, 0.35);
-      --tg-blue: #0088cc;
-      --text-main: #f8fafc;
-      --text-muted: #94a3b8;
-    }
+    <style>
+        :root {
+            --gold-gradient: linear-gradient(135deg, #FFF3B0 0%, #CA9E5A 45%, #8B6508 100%);
+            --telegram-cyan: #00f2fe;
+            --telegram-blue: #0072ff;
+            --electric-pulse: linear-gradient(135deg, #00f2fe 0%, #0072ff 50%, #7b2cbf 100%);
+            --bg-deep: #03060c;
+        }
 
-    * {
-      box-sizing: border-box;
-      margin: 0;
-      padding: 0;
-      font-family: 'Plus Jakarta Sans', sans-serif;
-    }
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            -webkit-tap-highlight-color: transparent;
+        }
 
-    body {
-      min-height: 100vh;
-      background: radial-gradient(circle at 50% 0%, rgba(212, 175, 55, 0.15) 0%, transparent 55%),
-                  radial-gradient(circle at 80% 100%, rgba(236, 72, 153, 0.12) 0%, transparent 50%),
-                  var(--bg-dark);
-      color: var(--text-main);
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      padding: 20px;
-    }
+        body {
+            font-family: 'Montserrat', sans-serif;
+            background-color: var(--bg-deep);
+            color: #ffffff;
+            min-height: 100vh;
+            display: flex;
+            justify-content: center;
+            align-items: flex-start;
+            overflow-x: hidden;
+            position: relative;
+        }
 
-    .card {
-      width: 100%;
-      max-width: 420px;
-      background: var(--card-bg);
-      backdrop-filter: blur(20px);
-      -webkit-backdrop-filter: blur(20px);
-      border: 1px solid rgba(255, 255, 255, 0.08);
-      border-radius: 28px;
-      padding: 36px 24px 28px;
-      text-align: center;
-      box-shadow: 0 25px 60px -15px rgba(0, 0, 0, 0.7), 0 0 40px -10px var(--accent-glow);
-    }
+        /* Ambient Dynamic Background */
+        .ambient-glow {
+            position: fixed;
+            top: 0;
+            left: 0;
+            width: 100%;
+            height: 100%;
+            pointer-events: none;
+            z-index: 0;
+            background:
+                radial-gradient(circle at 50% 15%, rgba(0, 180, 255, 0.15) 0%, transparent 60%),
+                radial-gradient(circle at 50% 85%, rgba(202, 158, 90, 0.12) 0%, transparent 70%),
+                radial-gradient(circle at 10% 40%, rgba(123, 44, 191, 0.1) 0%, transparent 50%);
+        }
 
-    /* Profile */
-    .avatar-wrap {
-      position: relative;
-      width: 105px;
-      height: 105px;
-      margin: 0 auto 16px;
-    }
+        /* Mobile Container: Meta Ads Ideal Ratio */
+        .mobile-wrapper {
+            width: 100%;
+            max-width: 440px;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            position: relative;
+            z-index: 1;
+            padding: 12px 18px 24px 18px;
+            box-shadow: 0 0 50px rgba(0, 0, 0, 0.8);
+        }
 
-    .avatar-wrap img {
-      width: 100%;
-      height: 100%;
-      border-radius: 50%;
-      object-fit: cover;
-      border: 3px solid var(--accent);
-      box-shadow: 0 0 20px var(--accent-glow);
-    }
+        /* Top Bar: Powered by AR Advertisement (WhatsApp Linked, No Number Shown) */
+        .top-advertiser-bar {
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            margin-bottom: 14px;
+        }
 
-    .badge {
-      position: absolute;
-      bottom: 2px;
-      right: 2px;
-      background: #229ed9;
-      color: #fff;
-      width: 26px;
-      height: 26px;
-      border-radius: 50%;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 13px;
-      border: 2px solid #0e0e17;
-    }
+        .ar-ad-badge {
+            display: inline-flex;
+            align-items: center;
+            gap: 7px;
+            background: rgba(255, 255, 255, 0.04);
+            border: 1px solid rgba(202, 158, 90, 0.35);
+            padding: 6px 14px;
+            border-radius: 50px;
+            font-size: 10px;
+            font-weight: 700;
+            letter-spacing: 1.5px;
+            color: #d1b46a;
+            text-decoration: none;
+            text-transform: uppercase;
+            backdrop-filter: blur(10px);
+            transition: all 0.3s ease;
+            box-shadow: 0 2px 10px rgba(0,0,0,0.5);
+        }
 
-    h1 {
-      font-size: 24px;
-      font-weight: 800;
-      background: linear-gradient(135deg, #ffffff 60%, var(--accent) 100%);
-      -webkit-background-clip: text;
-      -webkit-text-fill-color: transparent;
-      margin-bottom: 4px;
-    }
+        .ar-ad-badge:hover, .ar-ad-badge:active {
+            border-color: #25D366;
+            color: #25D366;
+            transform: scale(1.03);
+            box-shadow: 0 0 15px rgba(37, 211, 102, 0.4);
+        }
 
-    .tag {
-      font-size: 12px;
-      color: var(--text-muted);
-      letter-spacing: 0.6px;
-      text-transform: uppercase;
-      font-weight: 600;
-      margin-bottom: 22px;
-    }
+        .ar-ad-badge i {
+            font-size: 12px;
+            color: #25D366;
+        }
 
-    /* Countdown Ring */
-    .timer-wrap {
-      position: relative;
-      width: 90px;
-      height: 90px;
-      margin: 0 auto 16px;
-    }
+        /* Profile DP Unit */
+        .dp-display-section {
+            display: flex;
+            flex-direction: column;
+            align-items: center;
+            margin: 6px 0 12px 0;
+            position: relative;
+        }
 
-    .timer-svg {
-      width: 90px;
-      height: 90px;
-      transform: rotate(-90deg);
-    }
+        .dp-outer-ring {
+            width: 154px;
+            height: 154px;
+            border-radius: 50%;
+            padding: 4px;
+            background: linear-gradient(45deg, #00f2fe, #CA9E5A, #7b2cbf, #CA9E5A);
+            background-size: 300% 300%;
+            animation: ringRotate 4s linear infinite;
+            box-shadow: 0 0 25px rgba(0, 242, 254, 0.35), 0 0 40px rgba(202, 158, 90, 0.3);
+            position: relative;
+        }
 
-    .circle-bg {
-      fill: none;
-      stroke: rgba(255, 255, 255, 0.08);
-      stroke-width: 6;
-    }
+        @keyframes ringRotate {
+            0% { background-position: 0% 50%; }
+            50% { background-position: 100% 50%; }
+            100% { background-position: 0% 50%; }
+        }
 
-    .circle-bar {
-      fill: none;
-      stroke: var(--accent);
-      stroke-width: 6;
-      stroke-linecap: round;
-      stroke-dasharray: 251.2;
-      stroke-dashoffset: 0;
-      transition: stroke-dashoffset 1s linear;
-    }
+        .dp-inner-circle {
+            width: 100%;
+            height: 100%;
+            border-radius: 50%;
+            background: #060d1b;
+            overflow: hidden;
+            border: 3px solid #03060c;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+        }
 
-    .timer-text {
-      position: absolute;
-      inset: 0;
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      font-size: 26px;
-      font-weight: 800;
-    }
+        .dp-inner-circle svg {
+            width: 100%;
+            height: 100%;
+            display: block;
+        }
 
-    .status-text {
-      font-size: 13px;
-      color: var(--text-muted);
-      margin-bottom: 24px;
-    }
+        .dp-live-badge {
+            position: absolute;
+            bottom: -5px;
+            background: #e63946;
+            color: #fff;
+            font-size: 9px;
+            font-weight: 800;
+            padding: 3px 10px;
+            border-radius: 20px;
+            text-transform: uppercase;
+            letter-spacing: 1px;
+            border: 2px solid #03060c;
+            box-shadow: 0 0 10px rgba(230, 57, 70, 0.8);
+            display: flex;
+            align-items: center;
+            gap: 4px;
+        }
 
-    .status-text span {
-      color: var(--accent);
-      font-weight: 700;
-    }
+        .dp-live-badge .blink-dot {
+            width: 5px;
+            height: 5px;
+            background: #fff;
+            border-radius: 50%;
+            animation: pulseDot 1s infinite alternate;
+        }
 
-    /* CTA Button */
-    .btn-tg {
-      display: flex;
-      align-items: center;
-      justify-content: center;
-      gap: 10px;
-      width: 100%;
-      background: linear-gradient(135deg, #0088cc, #00a8e8);
-      color: #fff;
-      text-decoration: none;
-      padding: 15px 20px;
-      border-radius: 16px;
-      font-size: 15px;
-      font-weight: 700;
-      box-shadow: 0 10px 25px rgba(0, 136, 204, 0.35);
-      transition: transform 0.2s ease;
-    }
+        @keyframes pulseDot {
+            from { opacity: 0.3; }
+            to { opacity: 1; }
+        }
 
-    .btn-tg:hover {
-      transform: scale(1.02);
-    }
+        /* Branding Headings */
+        .title-block {
+            text-align: center;
+            margin-top: 10px;
+            margin-bottom: 12px;
+        }
 
-    .btn-tg svg {
-      width: 20px;
-      height: 20px;
-      fill: currentColor;
-    }
+        .official-badge-line {
+            display: inline-flex;
+            align-items: center;
+            gap: 5px;
+            color: #CA9E5A;
+            font-size: 11px;
+            font-weight: 700;
+            letter-spacing: 2.5px;
+            text-transform: uppercase;
+            margin-bottom: 2px;
+        }
 
-    /* Perks */
-    .features {
-      margin-top: 20px;
-      display: grid;
-      gap: 8px;
-    }
+        .official-badge-line i {
+            color: #00f2fe;
+            font-size: 13px;
+        }
 
-    .feat-row {
-      display: flex;
-      align-items: center;
-      gap: 10px;
-      font-size: 12px;
-      color: #cbd5e1;
-      background: rgba(255, 255, 255, 0.03);
-      padding: 9px 12px;
-      border-radius: 10px;
-      border: 1px solid rgba(255, 255, 255, 0.05);
-      text-align: left;
-    }
-  </style>
+        .brand-name {
+            font-family: 'Cinzel', serif;
+            font-size: 26px;
+            font-weight: 900;
+            letter-spacing: 1.5px;
+            background: var(--gold-gradient);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            text-transform: uppercase;
+            line-height: 1.15;
+            filter: drop-shadow(0 2px 10px rgba(202, 158, 90, 0.4));
+        }
+
+        .brand-tagline {
+            font-size: 11px;
+            color: #94a3b8;
+            letter-spacing: 1.5px;
+            font-weight: 600;
+            margin-top: 4px;
+            text-transform: uppercase;
+        }
+
+        /* 10-Second Auto Redirect Progress & Urgency */
+        .redirect-timer-card {
+            background: rgba(15, 23, 42, 0.65);
+            border: 1px solid rgba(0, 242, 254, 0.25);
+            border-radius: 12px;
+            padding: 10px 14px;
+            margin-bottom: 14px;
+            backdrop-filter: blur(8px);
+            text-align: center;
+            box-shadow: 0 4px 15px rgba(0, 0, 0, 0.3);
+        }
+
+        .timer-info-row {
+            display: flex;
+            justify-content: space-between;
+            align-items: center;
+            font-size: 11px;
+            font-weight: 700;
+            margin-bottom: 6px;
+        }
+
+        .timer-info-row span:first-child {
+            color: #f1f5f9;
+            display: flex;
+            align-items: center;
+            gap: 6px;
+        }
+
+        .timer-info-row span:first-child i {
+            color: #00f2fe;
+            animation: spinFast 3s linear infinite;
+        }
+
+        @keyframes spinFast {
+            0% { transform: rotate(0deg); }
+            100% { transform: rotate(360deg); }
+        }
+
+        .seconds-val {
+            color: #00f2fe;
+            font-weight: 900;
+            font-size: 13px;
+        }
+
+        .progress-bar-track {
+            width: 100%;
+            height: 5px;
+            background: rgba(255, 255, 255, 0.1);
+            border-radius: 10px;
+            overflow: hidden;
+        }
+
+        .progress-bar-fill {
+            width: 100%;
+            height: 100%;
+            background: linear-gradient(90deg, #00f2fe, #0072ff);
+            border-radius: 10px;
+            transition: width 1s linear;
+        }
+
+        /* POP-UP HIGH-IMPACT TELEGRAM BUTTON (PLACED UP HIGH) */
+        .cta-container {
+            margin-bottom: 18px;
+            perspective: 1000px;
+        }
+
+        .pop-tg-button {
+            display: block;
+            position: relative;
+            background: var(--electric-pulse);
+            border-radius: 18px;
+            padding: 16px 14px;
+            text-align: center;
+            text-decoration: none;
+            overflow: hidden;
+            box-shadow:
+                0 0 0 3px rgba(0, 242, 254, 0.4),
+                0 10px 30px rgba(0, 114, 255, 0.6),
+                0 0 45px rgba(123, 44, 191, 0.4);
+            animation: popPulse 1.8s infinite alternate ease-in-out;
+            transform-origin: center;
+        }
+
+        @keyframes popPulse {
+            0% {
+                transform: scale(0.98);
+                box-shadow: 0 0 0 2px rgba(0, 242, 254, 0.3), 0 8px 25px rgba(0, 114, 255, 0.5);
+            }
+            100% {
+                transform: scale(1.03);
+                box-shadow: 0 0 0 5px rgba(0, 242, 254, 0.7), 0 15px 40px rgba(0, 114, 255, 0.9), 0 0 50px rgba(202, 158, 90, 0.5);
+            }
+        }
+
+        /* Shimmering Glare Ray */
+        .pop-tg-button::after {
+            content: '';
+            position: absolute;
+            top: -50%;
+            left: -60%;
+            width: 50%;
+            height: 200%;
+            background: linear-gradient(
+                60deg,
+                rgba(255, 255, 255, 0) 20%,
+                rgba(255, 255, 255, 0.6) 50%,
+                rgba(255, 255, 255, 0) 80%
+            );
+            transform: rotate(25deg);
+            animation: lightPass 2.6s infinite ease-in-out;
+        }
+
+        @keyframes lightPass {
+            0% { left: -70%; }
+            50% { left: 130%; }
+            100% { left: 130%; }
+        }
+
+        .cta-content-wrap {
+            position: relative;
+            z-index: 2;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            gap: 12px;
+        }
+
+        .cta-tg-icon {
+            font-size: 32px;
+            color: #ffffff;
+            filter: drop-shadow(0 2px 6px rgba(0,0,0,0.4));
+        }
+
+        .cta-text-wrap {
+            text-align: left;
+        }
+
+        .cta-action-title {
+            font-size: 18px;
+            font-weight: 900;
+            color: #ffffff;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+            line-height: 1.1;
+            text-shadow: 0 2px 8px rgba(0, 0, 0, 0.5);
+        }
+
+        .cta-sub-perk {
+            font-size: 11px;
+            font-weight: 700;
+            color: #FFF3B0;
+            letter-spacing: 1px;
+            text-transform: uppercase;
+            display: flex;
+            align-items: center;
+            gap: 4px;
+            margin-top: 2px;
+        }
+
+        /* Life Changing Callout (No Clutter, Ultra High-Impact) */
+        .life-changing-card {
+            background: linear-gradient(135deg, rgba(202, 158, 90, 0.12) 0%, rgba(0, 242, 254, 0.08) 100%);
+            border: 1px solid rgba(202, 158, 90, 0.35);
+            border-radius: 14px;
+            padding: 12px 14px;
+            text-align: center;
+            margin-bottom: 16px;
+        }
+
+        .life-changing-card h3 {
+            font-size: 14px;
+            font-weight: 800;
+            color: #FFF3B0;
+            letter-spacing: 0.5px;
+            text-transform: uppercase;
+            margin-bottom: 3px;
+        }
+
+        .life-changing-card p {
+            font-size: 11px;
+            color: #cbd5e1;
+            font-weight: 600;
+            line-height: 1.35;
+        }
+
+        /* Essential Highlights (Shifted Below the CTA) */
+        .stats-highlight-grid {
+            display: grid;
+            grid-template-columns: 1fr 1fr;
+            gap: 10px;
+            margin-bottom: 16px;
+        }
+
+        .stat-pill {
+            background: rgba(255, 255, 255, 0.03);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 12px;
+            padding: 10px 10px;
+            display: flex;
+            align-items: center;
+            gap: 10px;
+        }
+
+        .stat-pill-icon {
+            width: 34px;
+            height: 34px;
+            border-radius: 9px;
+            background: rgba(0, 242, 254, 0.1);
+            color: #00f2fe;
+            display: flex;
+            align-items: center;
+            justify-content: center;
+            font-size: 15px;
+            flex-shrink: 0;
+            border: 1px solid rgba(0, 242, 254, 0.2);
+        }
+
+        .stat-pill:nth-child(2) .stat-pill-icon {
+            background: rgba(202, 158, 90, 0.1);
+            color: #CA9E5A;
+            border-color: rgba(202, 158, 90, 0.2);
+        }
+
+        .stat-pill-text h4 {
+            font-size: 13px;
+            font-weight: 800;
+            color: #ffffff;
+            line-height: 1.1;
+        }
+
+        .stat-pill-text p {
+            font-size: 9px;
+            font-weight: 600;
+            color: #94a3b8;
+            text-transform: uppercase;
+            letter-spacing: 0.5px;
+        }
+
+        /* VIP Urgency Counter */
+        .vip-urgency-row {
+            display: flex;
+            align-items: center;
+            justify-content: space-between;
+            background: rgba(230, 57, 70, 0.12);
+            border: 1px dashed rgba(230, 57, 70, 0.4);
+            border-radius: 10px;
+            padding: 9px 14px;
+            font-size: 11px;
+            font-weight: 700;
+            color: #ff9999;
+            margin-bottom: 18px;
+        }
+
+        .vip-urgency-row span:last-child {
+            background: #e63946;
+            color: #ffffff;
+            padding: 2px 7px;
+            border-radius: 6px;
+            font-size: 10px;
+            font-weight: 800;
+        }
+
+        /* Clean Footer */
+        .footer-note {
+            margin-top: auto;
+            text-align: center;
+            font-size: 10px;
+            color: #64748b;
+            letter-spacing: 0.5px;
+        }
+    </style>
 </head>
 <body>
 
-  <div class="card">
-    <!-- Profile -->
-    <div class="avatar-wrap">
-      <img src="https://images.unsplash.com/photo-1534528741775-53994a69daeb?auto=format&fit=crop&w=400&q=80" alt="Ishani Roy" />
-      <div class="badge">✓</div>
+    <div class="ambient-glow"></div>
+
+    <div class="mobile-wrapper">
+
+    
+        <!-- Profile DP Section (Cricket Analyst Theme) -->
+        <div class="dp-display-section">
+            <div class="dp-outer-ring">
+                <div class="dp-inner-circle">
+                    <!-- High-Res Custom Vector DP (Cricket Analyst Theme) -->
+                    <svg viewBox="0 0 200 200" fill="none" xmlns="http://www.w3.org/2000/svg">
+                        <defs>
+                            <radialGradient id="stadiumGlow" cx="50%" cy="30%" r="70%">
+                                <stop offset="0%" stop-color="#0e3a6c" />
+                                <stop offset="70%" stop-color="#040b18" />
+                                <stop offset="100%" stop-color="#02050d" />
+                            </radialGradient>
+                            <linearGradient id="neonCyan" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#00f2fe" />
+                                <stop offset="100%" stop-color="#0072ff" />
+                            </linearGradient>
+                            <linearGradient id="goldPlate" x1="0%" y1="0%" x2="100%" y2="100%">
+                                <stop offset="0%" stop-color="#FFF3B0" />
+                                <stop offset="100%" stop-color="#CA9E5A" />
+                            </linearGradient>
+                            <radialGradient id="cricketBall" cx="35%" cy="35%" r="65%">
+                                <stop offset="0%" stop-color="#ff6b6b" />
+                                <stop offset="45%" stop-color="#d90429" />
+                                <stop offset="100%" stop-color="#590004" />
+                            </radialGradient>
+                        </defs>
+                        <!-- Stadium Background -->
+                        <rect width="200" height="200" fill="url(#stadiumGlow)"/>
+                        <!-- Floodlights -->
+                        <circle cx="35" cy="40" r="14" fill="#ffffff" opacity="0.15" />
+                        <circle cx="165" cy="40" r="14" fill="#ffffff" opacity="0.15" />
+                        <path d="M0 120 C 60 100, 140 100, 200 120 L200 200 L0 200 Z" fill="#064e3b" opacity="0.4"/>
+                        <!-- Cricket Analytics HUD Screen -->
+                        <rect x="132" y="65" width="55" height="75" rx="6" fill="#001428" fill-opacity="0.75" stroke="#00f2fe" stroke-width="1.2"/>
+                        <path d="M138 120 L146 110 L156 115 L170 95 L180 82" stroke="#00f2fe" stroke-width="2" stroke-linecap="round"/>
+                        <circle cx="180" cy="82" r="3" fill="#FFF3B0"/>
+                        <rect x="138" y="73" width="22" height="4" rx="2" fill="#00f2fe"/>
+                        <rect x="138" y="128" width="18" height="3" rx="1.5" fill="#CA9E5A"/>
+                        <rect x="160" y="128" width="20" height="3" rx="1.5" fill="#4ade80"/>
+                        <!-- Leather Cricket Ball Glowing -->
+                        <circle cx="165" cy="48" r="14" fill="url(#cricketBall)" filter="drop-shadow(0 0 8px rgba(217, 4, 41, 0.7))"/>
+                        <path d="M154 42 C162 45, 168 51, 176 54" stroke="#ffffff" stroke-width="1.2" stroke-dasharray="2,2"/>
+                        <!-- Male Analyst Character -->
+                        <path d="M60 145 C60 130, 80 125, 100 125 C120 125, 140 130, 140 145 L150 200 L50 200 Z" fill="#0f2b48"/>
+                        <!-- Shirt Collar & Tie -->
+                        <path d="M85 125 L100 145 L115 125 Z" fill="#1e3a5f"/>
+                        <path d="M100 145 L95 190 L105 190 Z" fill="#CA9E5A"/>
+                        <!-- Neck & Face -->
+                        <path d="M90 110 L110 110 L110 130 L90 130 Z" fill="#d49b6a"/>
+                        <path d="M78 75 C78 55, 122 55, 122 75 C122 100, 114 115, 100 115 C86 115, 78 100, 78 75 Z" fill="#e5aa7a"/>
+                        <!-- Beard & Hair -->
+                        <path d="M76 68 C76 45, 124 45, 124 68 C124 55, 76 55, 76 68 Z" fill="#1a1a1a"/>
+                        <path d="M82 92 C82 114, 118 114, 118 92 C118 105, 82 105, 82 92 Z" fill="#2d1e18" opacity="0.85"/>
+                        <!-- Broadcaster Headset with Mic -->
+                        <path d="M72 70 C70 42, 130 42, 128 70" stroke="#00f2fe" stroke-width="3.5" fill="none"/>
+                        <rect x="68" y="65" width="8" height="18" rx="4" fill="#CA9E5A"/>
+                        <rect x="124" y="65" width="8" height="18" rx="4" fill="#CA9E5A"/>
+                        <path d="M72 78 Q72 102 94 102" stroke="#00f2fe" stroke-width="2.5" fill="none"/>
+                        <circle cx="97" cy="102" r="4.5" fill="#ff4d4d"/>
+                        <!-- Analyst Microphone in Hand -->
+                        <path d="M60 170 L72 135" stroke="#d49b6a" stroke-width="9" stroke-linecap="round"/>
+                        <rect x="70" y="118" width="10" height="16" rx="4" fill="#222" stroke="#CA9E5A" stroke-width="1.5"/>
+                        <circle cx="75" cy="115" r="5" fill="#444"/>
+                    </svg>
+                </div>
+            </div>
+            <div class="dp-live-badge">
+                <span class="blink-dot"></span> LIVE ANALYSIS
+            </div>
+        </div>
+
+        <!-- Typography / Brand Name -->
+        <div class="title-block">
+            <div class="official-badge-line">
+                <i class="fa-solid fa-circle-check"></i>
+                <span>VERIFIED CRICKET EXPERT</span>
+            </div>
+            <h1 class="brand-name">SUBHAM SINGH</h1>
+            <p class="brand-tagline">India's Most Accurate Cricket Mastermind</p>
+        </div>
+
+        <!-- 10-Second Auto-Redirect Urgency Card -->
+        <div class="redirect-timer-card">
+            <div class="timer-info-row">
+                <span><i class="fa-solid fa-bolt-lightning"></i> Auto-Redirecting to Telegram:</span>
+                <span class="seconds-val"><span id="secondsLeft">10</span>s</span>
+            </div>
+            <div class="progress-bar-track">
+                <div class="progress-bar-fill" id="timerProgress"></div>
+            </div>
+        </div>
+
+        <!-- POP-UP COLORFUL TELEGRAM BUTTON (PLACED UP HIGH) -->
+        <div class="cta-container">
+            <a href="https://telegram.dog/+dcDX0X7J6SxkZmQ1" target="_blank" class="pop-tg-button" id="mainTelegramCTA">
+                <div class="cta-content-wrap">
+                    <i class="fa-brands fa-telegram cta-tg-icon"></i>
+                    <div class="cta-text-wrap">
+                        <div class="cta-action-title">JOIN FREE TELEGRAM NOW</div>
+                        <div class="cta-sub-perk">
+                            <i class="fa-solid fa-fire"></i> 100% Free Lifetime VIP Access
+                        </div>
+                    </div>
+                </div>
+            </a>
+        </div>
+
+        <!-- Life Changing Callout Card -->
+        <div class="life-changing-card">
+            <h3>⚡ EK DECISION, LIFE BADAL DEGA! ⚡</h3>
+            <p>Sahi information aur perfect match prediction ke sath apna loss recover karein aur VIP profit family ka hissa banein.</p>
+        </div>
+
+        <!-- Highlights & Essential Badges (Positioned Below Button) -->
+        <div class="stats-highlight-grid">
+            <div class="stat-pill">
+                <div class="stat-pill-icon">
+                    <i class="fa-solid fa-trophy"></i>
+                </div>
+                <div class="stat-pill-text">
+                    <h4>98.8% Ratio</h4>
+                    <p>Winning Accuracy</p>
+                </div>
+            </div>
+            <div class="stat-pill">
+                <div class="stat-pill-icon">
+                    <i class="fa-solid fa-users"></i>
+                </div>
+                <div class="stat-pill-text">
+                    <h4>100K+ Active</h4>
+                    <p>Trusted Members</p>
+                </div>
+            </div>
+        </div>
+
+        <!-- Limited Spots VIP Urgency -->
+        <div class="vip-urgency-row">
+            <span><i class="fa-solid fa-stopwatch"></i> Free Entry Closes Soon</span>
+            <span>ONLY 12 SEATS LEFT</span>
+        </div>
+
+        <!-- Footer -->
+        <footer class="footer-note">
+            ©️ 2026 SUBHAM SINGH. All Rights Reserved.
+        </footer>
+
     </div>
 
-    <h1>SUBHAM SINGH</h1>
-    <p class="tag">Official VIP Community</p>
+    <!-- 10-Second Auto Redirect Script -->
+    <script>
+        const TELEGRAM_URL = "https://telegram.dog/+dcDX0X7J6SxkZmQ1";
+        let countdownSeconds = 13;
+        const totalDuration = 10;
+        const secondsElement = document.getElementById("secondsLeft");
+        const progressElement = document.getElementById("timerProgress");
 
-    <!-- 15s Timer -->
-    <div class="timer-wrap">
-      <svg class="timer-svg" viewBox="0 0 90 90">
-        <circle class="circle-bg" cx="45" cy="45" r="40" />
-        <circle class="circle-bar" id="ring" cx="45" cy="45" r="40" />
-      </svg>
-      <div class="timer-text" id="count">15</div>
-    </div>
+        const redirectTimer = setInterval(() => {
+            countdownSeconds--;
 
-    <p class="status-text">Opening channel in <span id="num">15</span> seconds...</p>
+            if (secondsElement) {
+                secondsElement.innerText = countdownSeconds;
+            }
 
-    <!-- CTA -->
-    <a href="https://t.me/+WeT5KnaJT9ozNTg1" class="btn-tg">
-      <svg viewBox="0 0 24 24"><path d="M12 2C6.48 2 2 6.48 2 12s4.48 10 10 10 10-4.48 10-10S17.52 2 12 2zm4.64 6.8c-.15 1.58-.8 5.42-1.13 7.19-.14.75-.42 1-.68 1.03-.58.05-1.02-.38-1.58-.75-.88-.58-1.38-.94-2.23-1.5-.99-.65-.35-1.01.22-1.59.15-.15 2.71-2.48 2.76-2.69a.2.2 0 00-.05-.18c-.06-.05-.14-.03-.21-.02-.09.02-1.49.95-4.22 2.79-.4.27-.76.41-1.08.4-.36-.01-1.04-.2-1.55-.37-.63-.2-1.12-.31-1.08-.66.02-.18.27-.36.75-.55 2.92-1.27 4.86-2.11 5.83-2.51 2.78-1.16 3.35-1.36 3.73-1.36.08 0 .27.02.39.12.1.08.13.19.14.27-.01.06.01.24 0 .38z"/></svg>
-      Join Channel Now
-    </a>
+            if (progressElement) {
+                const percentage = (countdownSeconds / totalDuration) * 100;
+                progressElement.style.width = percentage + "%";
+            }
 
-    <!-- Trust signals -->
-    <div class="features">
-      <div class="feat-row">🔒 100% Free VIP Access Guaranteed</div>
-      <div class="feat-row">⚡ Daily Verified Updates & Signals</div>
-    </div>
-  </div>
+            if (countdownSeconds <= 0) {
+                clearInterval(redirectTimer);
+                window.location.href = TELEGRAM_URL;
+            }
+        }, 1000);
+    </script>
 
-  <script>
-    const targetLink = "https://t.me/+WeT5KnaJT9ozNTg1";
-    let seconds = 3;
-    const totalSeconds = 15;
-
-    const countEl = document.getElementById("count");
-    const numEl = document.getElementById("num");
-    const ringEl = document.getElementById("ring");
-    const perimeter = 2 * Math.PI * 40; // 251.2
-
-    ringEl.style.strokeDasharray = perimeter;
-
-    const timer = setInterval(() => {
-      seconds--;
-      if (seconds <= 0) {
-        clearInterval(timer);
-        window.location.href = targetLink;
-        return;
-      }
-      countEl.textContent = seconds;
-      numEl.textContent = seconds;
-      ringEl.style.strokeDashoffset = perimeter * ((totalSeconds - seconds) / totalSeconds);
-    }, 1000);
-  </script>
 </body>
+</html>
 </html>
